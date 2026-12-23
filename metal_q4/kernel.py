@@ -1,4 +1,4 @@
-"""Q4_K GEMV kernel for Metal, built as tinygrad UOps."""
+"""Q4_K / Q6_K GEMV kernels for Metal, built as tinygrad UOps."""
 from __future__ import annotations
 
 from tinygrad import Tensor, UOp, dtypes
