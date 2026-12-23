@@ -26,6 +26,12 @@ Output tokens match tinygrad exactly (verified 512 and 2048-token contexts). Pre
 - `run_llm.py` — runs `tinygrad.llm.cli` with the patches applied
 - `test_kernel.py`, `test_q6k.py`, `test_attn.py` — kernel correctness vs tinygrad reference
 
+## Docs
+
+- [docs/kernels.md](docs/kernels.md): Q4_K/Q6_K GEMV and decode attention kernels, layouts, tinygrad pitfalls.
+- [docs/performance.md](docs/performance.md): measurements, bandwidth roofline, what is theoretically left.
+- [docs/pi-server.md](docs/pi-server.md): OpenAI-compatible Metal server, Llama tool protocol fixes, chat-only wrapper.
+
 ## Setup
 
 ```sh
